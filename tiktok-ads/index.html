@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Autorização TikTok — MKL Store</title>
+<style>
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; color:#1d2433; background:#f7f8fa; line-height:1.6; }
+  .box { max-width:640px; margin:60px auto; background:#fff; border:1px solid #e3e6ec; border-radius:10px; padding:28px; }
+  h1 { font-size:22px; margin:0 0 10px; }
+  .muted { color:#5b6475; }
+  #estado { font-weight:600; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>MKL Comércio Digital LTDA — autorização do TikTok</h1>
+  <p id="estado">Página de retorno da autorização da ferramenta interna de anúncios da MKL.</p>
+  <p class="muted">Se você chegou aqui depois de autorizar no TikTok, copie o endereço completo desta página (barra do navegador) e cole na ferramenta interna. Nada desta página é enviado a lugar nenhum.</p>
+  <p class="muted" lang="en">Return page for the authorization of MKL's internal ads tool. If you arrived here after authorizing on TikTok, copy the full address of this page and paste it into the internal tool. Nothing on this page is sent anywhere.</p>
+</div>
+<script>
+  var p = new URLSearchParams(location.search);
+  if (p.get('auth_code') || p.get('code')) {
+    document.getElementById('estado').textContent = 'Autorização recebida. Copie o endereço completo desta página.';
+  }
+</script>
+</body>
+</html>
